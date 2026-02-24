@@ -1,0 +1,6 @@
+fastmcp
+pydantic
+aiohttp
+python-dotenv
+fastapi
+uvicorn
